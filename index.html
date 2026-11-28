@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8f101d">
+<meta name="description" content="Lab Group 口コミキャンペーン結果発表。全店舗で116件の口コミをいただきました。ご参加ありがとうございました。">
+<title>口コミキャンペーン結果発表｜Lab Group</title>
+<style>
+:root{--red:#971523;--deep:#650b16;--gold:#c89b42;--pale:#fff5df;--cream:#fffaf0;--ink:#342b27}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;line-height:1.85}
+a{color:inherit}
+.hero{position:relative;background:linear-gradient(135deg,#fff8e8,#f9e8c6);padding:0 0 56px;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#d8b15e;font-size:48px;opacity:.45}
+.hero:before{top:30px;left:5%}.hero:after{right:7%;bottom:25px}
+.hero-inner{max-width:980px;margin:auto;padding:26px 20px 0;text-align:center}
+.brand{font-family:Georgia,serif;font-size:clamp(25px,5vw,42px);letter-spacing:.04em;margin:8px 0 2px;color:#171313}
+.brand-sub{font-size:10px;letter-spacing:.2em;margin:0 0 22px}
+.flyer{display:block;width:min(100%,620px);height:auto;margin:0 auto 28px;border:5px solid #fff;border-radius:14px;box-shadow:0 12px 35px #5b321a22}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:13px}
+.hero h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--red);font-size:clamp(30px,7vw,58px);line-height:1.25;margin:10px 0 14px;text-shadow:1px 2px #fff}
+.lead{font-size:clamp(15px,3vw,20px);font-weight:700;margin:0 auto 25px}
+.total-badge{display:inline-block;background:var(--red);color:white;border:2px solid var(--gold);border-radius:18px;padding:16px 32px;box-shadow:0 8px 20px #7e101c24}
+.total-badge strong{display:block;font-family:Georgia,serif;font-size:clamp(42px,9vw,68px);line-height:1.05}
+.total-badge span{font-size:14px;letter-spacing:.08em}
+.stats{max-width:900px;margin:30px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 14px}
+.stat{background:#fff;border:1px solid #ead7aa;border-radius:12px;padding:13px 8px}
+.stat strong{display:block;color:var(--red);font-size:clamp(22px,5vw,34px);line-height:1.2}
+.stat span{font-size:12px;color:#75675c}
+section{padding:56px 18px}
+.section-inner{max-width:960px;margin:auto}
+.section-head{text-align:center;margin-bottom:30px}
+.section-head .en{font-family:Georgia,serif;color:var(--gold);letter-spacing:.2em;font-size:12px}
+.section-head h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--red);font-size:clamp(26px,5vw,38px);margin:4px 0 8px}
+.section-head p{margin:0;color:#76685d;font-size:14px}
+.special-section{background:linear-gradient(140deg,#fff3d6,#fffaf0 60%,#f6e5bf)}
+.special-card{max-width:780px;margin:auto;background:#fff;border:2px solid var(--gold);border-radius:20px;padding:26px 24px;text-align:center;box-shadow:0 12px 30px #7e101c12}
+.crown{font-size:40px;line-height:1.2}
+.special-card h3{font-family:"Yu Mincho",serif;color:var(--red);font-size:clamp(24px,5vw,34px);margin:8px 0}
+.amount{font-family:Georgia,serif;color:var(--red);font-weight:700;font-size:clamp(32px,7vw,48px);line-height:1.2}
+.amount small{font-family:inherit;font-size:16px}
+.pending{margin:18px auto 0;padding:16px;border:1px dashed #d5bd8b;border-radius:10px;background:#fffaf0;color:#85745c}
+.pending strong{display:block;color:var(--red);font-size:17px}
+.winners-section{background:#fff}
+.winner-card{border:1px solid #e7d6b4;border-radius:18px;margin:0 auto 24px;overflow:hidden;background:#fffdf8;box-shadow:0 8px 24px #56351a0c}
+.winner-top{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--red);color:#fff;padding:10px 18px}
+.winner-label{font-weight:700;font-size:13px;letter-spacing:.06em}
+.prize{background:#fff2cf;color:var(--red);font-weight:800;border-radius:30px;padding:5px 13px;white-space:nowrap;font-size:14px}
+.store-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px 8px}
+.eyebrow{font-family:Georgia,serif;color:var(--gold);font-size:10px;letter-spacing:.18em;margin:0}
+.store-row h3{font-family:"Yu Mincho",serif;color:var(--red);font-size:clamp(23px,4vw,30px);margin:0}
+.nickname{margin:3px 0 0;color:#786b60;font-size:13px}
+.nickname strong{color:var(--ink)}
+.count{background:#fff2d5;border:1px solid #e7d09a;border-radius:10px;padding:8px 13px;text-align:center;min-width:90px}
+.count small{display:block;font-size:10px;color:#77644b}
+.count strong{font-family:Georgia,serif;font-size:27px;color:var(--red);line-height:1.2}
+.count i{font-family:inherit;font-size:13px;font-style:normal;margin-left:2px}
+.highlight{margin:12px 20px 0;background:#fff2d5;border-left:4px solid var(--gold);padding:11px 14px;color:var(--red);font-weight:800}
+.review-body{padding:16px 22px 23px;font-size:14px;line-height:2;color:#403630}
+.draw-section{background:linear-gradient(160deg,#f8edda,#fffaf0)}
+.draw-banner{background:#1d6682;color:#fff;border-radius:15px;padding:20px;text-align:center;margin-bottom:22px;box-shadow:0 8px 20px #17495d22}
+.draw-banner h3{font-family:"Yu Mincho",serif;font-size:clamp(22px,5vw,32px);margin:0}
+.draw-banner strong{font-family:Georgia,serif;color:#ffe5a4;font-size:clamp(36px,8vw,54px)}
+.draw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.draw-slot{background:#fff;border:1px dashed #cbb47d;border-radius:10px;min-height:75px;padding:12px 8px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.draw-slot span{font-size:10px;color:#9b8459;letter-spacing:.1em}
+.draw-slot strong{color:#a99a82;font-size:14px;font-weight:500}
+.thanks{background:var(--red);color:#fff;text-align:center;padding:55px 20px}
+.thanks h2{font-family:"Yu Mincho",serif;font-size:clamp(25px,5vw,36px);margin:0 0 15px}
+.thanks p{max-width:720px;margin:0 auto;color:#fff6e7}
+.footer{background:#211b18;color:#f8e9c9;text-align:center;padding:26px 16px}
+.footer .brand{color:#fff;font-size:27px;margin:0}
+.footer small{font-size:10px;letter-spacing:.12em}
+@media(max-width:600px){
+ .hero{padding-bottom:38px}.hero-inner{padding-left:14px;padding-right:14px}
+ .flyer{width:100%;border-width:3px;margin-bottom:22px}
+ section{padding:42px 13px}
+ .stats{gap:6px;padding:0}.stat{padding:11px 4px}.stat span{font-size:10px}
+ .special-card{padding:22px 15px}
+ .winner-top{padding:9px 12px}.winner-label{font-size:11px}
+ .store-row{padding:15px 13px 7px}.count{min-width:76px;padding:6px 8px}
+ .highlight{margin:10px 13px 0;padding:9px 11px;font-size:13px}
+ .review-body{padding:13px 15px 19px;font-size:13px}
+ .draw-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">Lab Group</div>
+    <p class="brand-sub">BEAUTY &amp; WELLNESS FOR A BETTER LIFE</p>
+    <p class="kicker">THANK YOU FOR YOUR REVIEWS</p>
+    <h1>口コミキャンペーン<br>結果発表</h1>
+    <p class="lead">あなたの声が、私たちの力になりました。<br>たくさんのご投稿、本当にありがとうございます。</p>
+    <div class="total-badge"><span>全店舗でいただいた口コミ</span><strong>116<small style="font-size:.35em">件</small></strong></div>
+    <div class="stats">
+      <div class="stat"><strong>21<span style="font-size:.55em">名</span></strong><span>当選者</span></div>
+      <div class="stat"><strong>100,000<span style="font-size:.45em">円</span></strong><span>プレゼント総額</span></div>
+      <div class="stat"><strong>5<span style="font-size:.55em">店舗</span></strong><span>参加店舗</span></div>
+    </div>
+    <img class="flyer" src="assets/campaign-flyer.jpg" alt="Lab Group 全店舗口コミキャンペーン告知">
+  </div>
+</header>
+
+<section class="special-section" id="special">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="en">SPECIAL AWARD</span>
+      <h2>Lab Group 特別賞</h2>
+      <p>たくさんの素敵な口コミの中から選ばれた特別賞</p>
+    </div>
+    <div class="special-card">
+      <div class="crown">👑</div>
+      <h3>Lab Group 特別賞</h3>
+      <div class="amount">20,000<small>円分</small></div>
+      <div class="pending"><strong>受賞者・口コミ内容</strong>発表内容をこちらに掲載します</div>
+    </div>
+  </div>
+</section>
+
+<section class="winners-section" id="store-awards">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="en">BEST REVIEW AWARDS</span>
+      <h2>各店舗 ベスト口コミ賞</h2>
+      <p>各店舗から1名様に、選べるギフト10,000円分をプレゼント</p>
+    </div>
+    
+    <article class="winner-card" id="winner-1">
+      <div class="winner-top">
+        <span class="winner-label">店舗別 ベスト口コミ賞</span>
+        <span class="prize">10,000円分</span>
+      </div>
+      <div class="store-row">
+        <div>
+          <p class="eyebrow">BEST REVIEW AWARD</p>
+          <h3>Reset Lab</h3>
+          <p class="nickname">受賞ペンネーム：<strong>あーちょ</strong></p>
+        </div>
+        <div class="count"><small>口コミ投稿数</small><strong>15<i>件</i></strong></div>
+      </div>
+      <p class="highlight">「お肌だけでなく、心まで満たされる毎月のエステ時間」</p>
+      <div class="review-body">私にとって毎月のエステはお肌を綺麗にするだけでなく、心まで満たされる大切な時間です♪<br>
+担当スタッフさんの施術はとても心地よく、いつも安心してお任せしています。私自身より私のお肌のことをよく理解してくださっていて、その時々のお肌の状態に合わせて丁寧にケアしてくださるおかげで、通うたびに綺麗になっていくのを実感しています！<br>
+美容について詳しくない私にも1つひとつ分かりやすく教えてくださり、自宅でのケア方法までアドバイスしていただいています。担当スタッフさんに出会ってから毎日のスキンケアを以前よりも意識するようになり、自分のお肌を大切にすることが楽しみになっています。<br>
+先日の彼との旅行前にもお肌を整えていただき、旅行中化粧ノリも良く、彼にも褒めてもらえてとても嬉しかったです！大切な人との時間を自信を持って楽しめているのも担当スタッフさんのおかげだと感じています。<br>
+また、スキンケアだけでなく日常の話もたくさん聞いていただき、毎月会えるのをとても楽しみにしています！いつも親身になって理想のお肌に近づけるよう一緒に歩んでくださり、ありがとうございます！これからもよろしくお願いします！</div>
+    </article>
+    
+
+    <article class="winner-card" id="winner-2">
+      <div class="winner-top">
+        <span class="winner-label">店舗別 ベスト口コミ賞</span>
+        <span class="prize">10,000円分</span>
+      </div>
+      <div class="store-row">
+        <div>
+          <p class="eyebrow">BEST REVIEW AWARD</p>
+          <h3>Mens Lab</h3>
+          <p class="nickname">受賞ペンネーム：<strong>いっしょい</strong></p>
+        </div>
+        <div class="count"><small>口コミ投稿数</small><strong>18<i>件</i></strong></div>
+      </div>
+      <p class="highlight">「毎回安心して任せられる」「効果も接客も大満足！」</p>
+      <div class="review-body">ヒゲとVIOの12回コースが無事に終了し、気になるところのチョイ打ちと膝下の追加契約でお邪魔しました！長く通っていますが、やっぱりここを選んで大正解でした。<br>
+スタッフの皆さんの接客が本当にきめ細やかで丁寧です。特に痛みが強い箇所への配慮や声かけが素晴らしく、毎回安心して任せられます！<br>
+自分で処理するのが難しいVIOを事前シェービング不要で施術してもらえるのも本当にありがたいです。この手軽さがあったからこそ、ストレスなく最後まで通い続けられました。<br>
+施術後のアフタードリンクなど細やかな心遣いも嬉しく、居心地の良さは抜群です。効果も接客も大満足なので、今回迷わず膝下もお願いすることにしました。<br>
+サロン選びで迷っている男性に全力でおすすめしたいお店です！これからもよろしくお願いします！</div>
+    </article>
+    
+
+    <article class="winner-card" id="winner-3">
+      <div class="winner-top">
+        <span class="winner-label">店舗別 ベスト口コミ賞</span>
+        <span class="prize">10,000円分</span>
+      </div>
+      <div class="store-row">
+        <div>
+          <p class="eyebrow">BEST REVIEW AWARD</p>
+          <h3>Scalp Lab</h3>
+          <p class="nickname">受賞ペンネーム：<strong>mumu</strong></p>
+        </div>
+        <div class="count"><small>口コミ投稿数</small><strong>7<i>件</i></strong></div>
+      </div>
+      <p class="highlight">「驚くほど髪が増えていました」「いろんなスタイルができるように！」</p>
+      <div class="review-body">数年前から髪が薄くなり頭皮が透けて見えるのが嫌で、1年ほど前からこちらに通い始めました。初めのうちは2週間おきに通いながら、シャンプー、トリートメントとローション、エッセンスでホームケアをしました。<br>
+数カ月通ったころに、初めて来たときの頭頂部の写真と比べて見せてもらったとき、驚くほど髪が増えていました。以前は頭皮を隠す髪型ばかりしていたのに、段々といろんなスタイルができるようになって、それがとても嬉しいです。<br>
+育毛サロンの料金は高いイメージがあったのですが、こちらの事情に合わせて続けやすい方法を提案してもらえたので成果が出るまで続けることが出来ました。<br>
+1年前にこちらのお店に来ることに決めて、本当に良かったと思っています。</div>
+    </article>
+    
+
+    <article class="winner-card" id="winner-4">
+      <div class="winner-top">
+        <span class="winner-label">店舗別 ベスト口コミ賞</span>
+        <span class="prize">10,000円分</span>
+      </div>
+      <div class="store-row">
+        <div>
+          <p class="eyebrow">BEST REVIEW AWARD</p>
+          <h3>くるるん本店</h3>
+          <p class="nickname">受賞ペンネーム：<strong>Sasa</strong></p>
+        </div>
+        <div class="count"><small>口コミ投稿数</small><strong>38<i>件</i></strong></div>
+      </div>
+      <p class="highlight">「悩みが一気に解消」「写真を撮るのがとても楽しい！」</p>
+      <div class="review-body">いつも綺麗にしていただきありがとうございます！スタッフの方が毎回とても丁寧に施術してくださり、安心して頼りにしています。ずっと目の左右差と逆まつげに悩んでおり、目に綺麗に光が入らないため写真を撮られるのも苦手でした。しかし、こちらのサロンで施術していただくようになってからその悩みが一気に解消されました。<br>
+周囲からも「瞳がぱっちりして綺麗」「自まつ毛とは思えないくらい長くて綺麗なカール！」と褒められることが増えました。自分に自信が持てるようになり、今では写真を撮るのがとても楽しいです。本当に出会えてよかったサロンです。いつも素敵な仕上がりをありがとうございます！</div>
+    </article>
+    
+
+    <article class="winner-card" id="winner-5">
+      <div class="winner-top">
+        <span class="winner-label">店舗別 ベスト口コミ賞</span>
+        <span class="prize">10,000円分</span>
+      </div>
+      <div class="store-row">
+        <div>
+          <p class="eyebrow">BEST REVIEW AWARD</p>
+          <h3>くるるん倉敷店</h3>
+          <p class="nickname">受賞ペンネーム：<strong>さゆ</strong></p>
+        </div>
+        <div class="count"><small>口コミ投稿数</small><strong>38<i>件</i></strong></div>
+      </div>
+      <p class="highlight">「丁寧・早い・仕上がりが綺麗」の三拍子！</p>
+      <div class="review-body">今まで色んなまつげパーマサロンへ行きましたが、こちらのお店は【丁寧・早い・仕上がりが綺麗】の三拍子が全て揃っています。なかなか三拍子が揃う店舗さんに出会ったことがないのですが、こちらでは施術に対して大変満足し通い始めて2年が経ちます。<br>
+いつもまつげパーマをお願いしますが、毎回薬剤がしみていないか確認し、仕上がりも念入りにチェックしてくれるので安心しています。<br>
+また2号線からすぐの場所なので、遠方から通っていますが利便性も良く通いやすいです。オプションでヘッドマッサージを追加しますが、座り心地が良いリクライニングチェアに心地良いマッサージで疲れも取れます。<br>
+まつげパーマの施術中は、待ってる時間含め肩が凝るのでヘッドマッサージをして疲れを癒し、施術後はまつげが綺麗になってるのですごく満足して帰れます。</div>
+    </article>
+    
+  </div>
+</section>
+
+<section class="draw-section" id="draw">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="en">LUCKY DRAW PRESENT</span>
+      <h2>口コミ投稿で抽選プレゼント</h2>
+      <p>口コミをご投稿いただいた方の中から、抽選で15名様にプレゼント</p>
+    </div>
+    <div class="draw-banner">
+      <h3>抽選で <strong>15名様</strong> に</h3>
+      <strong>2,000円分</strong><br>選べるギフトをプレゼント！
+    </div>
+    <div class="draw-grid">
+<div class="draw-slot"><span>LUCKY WINNER 01</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 02</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 03</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 04</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 05</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 06</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 07</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 08</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 09</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 10</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 11</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 12</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 13</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 14</span><strong>当選者発表までお待ちください</strong></div>
+<div class="draw-slot"><span>LUCKY WINNER 15</span><strong>当選者発表までお待ちください</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="thanks">
+  <h2>たくさんのご投稿、ありがとうございました。</h2>
+  <p>皆さまからいただいた温かいお声を大切に、これからもサービス向上と、より良いサロンづくりに努めてまいります。<br>今後ともLab Groupをよろしくお願いいたします。</p>
+</section>
+<footer class="footer">
+  <div class="brand">Lab Group</div>
+  <small>BEAUTY &amp; WELLNESS FOR A BETTER LIFE</small>
+</footer>
+</body>
+</html>
